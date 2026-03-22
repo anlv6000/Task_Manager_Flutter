@@ -1,0 +1,5 @@
+# Bỏ qua tất cả node_modules ở mọi cấp
+**/node_modules/
+
+# Bỏ qua tất cả file .env ở mọi cấp
+**/.env
